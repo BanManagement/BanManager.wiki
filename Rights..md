@@ -1,1 +1,0 @@
-Am i allowed to change the frostbite loge and url to one of my own?
