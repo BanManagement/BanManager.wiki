@@ -1,0 +1,11 @@
+- [x] Associate console output
+- [x] Associate player locations of both actor and player
+ - [x] World, X, Y, Z, Pitch, Yaw
+- [x] Associate reason
+- [ ] Assign reports to certain staff members
+- [ ] Allow staff to make comments on a report for discussions
+- [ ] Each report should have a status (Does this need to be customised per owner/network?)
+ - Open, Unresolved, etc.
+- [ ] Report should show the outcome of the report
+ - E.g. player warned, banned, muted etc
+ - Should the command closing the report also take care of the ban/mute options as well? That way it can be explicitly associated with the report easily.
